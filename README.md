@@ -1,22 +1,22 @@
 # Bülent Ahmet Turan
 
-I build software that turns complex research and content workflows into clear, usable tools.
+I build tools for work that is easy to lose track of: following sources, sorting through incoming material, and getting the right information to the next person.
 
-My work brings together TypeScript, JavaScript, Python, Cloudflare Workers, and data-backed interfaces. I care about readable code, reliable automation, and decisions people can trace.
+I work mostly with TypeScript, JavaScript, Python, and Cloudflare Workers. I like systems where you can see where an item came from, what happened to it, and what still needs a human decision.
 
 ## Projects
 
 These are short project overviews and concepts. Project source code is private.
 
-- [Global Content OS](projects/global-content-os/README.md) — Source monitoring and editorial review.
-- [Channel Content OS](projects/channel-content-os/README.md) — Content production, rendering, and quality checks.
-- [AI Resource Library](projects/ai-resource-library/README.md) — A structured catalog of AI tools and research notes.
-- [Footballevo](projects/footballevo/README.md) — A scouting project for tracking player development and estimating future growth from performance indicators.
-- [News Spy](projects/news-spy/README.md) (concept) — Global and local news analysis to surface early signals that may affect asset values.
-- [Futboscope](projects/futboscope/README.md) — Football media and motion graphics workflow.
-- [Türkiye Scholarships](projects/turkiye-scholarships/README.md) — Scholarship information and multilingual web experience.
-- [History YouTube Studio](projects/history-youtube-studio/README.md) — Research-led video production workflow.
-- [Kaduse Medikal](projects/kaduse-medikal/README.md) — A medical brand and post-production system.
-- [igpipe](projects/igpipe/README.md) — Social content analysis and project handoff.
+- [Global Content OS](projects/global-content-os/README.md) — Follows incoming sources, catches repeat stories, and gives an editor one place to decide what is worth turning into a brief. The original source and the approval decision stay attached to the item.
+- [Channel Content OS](projects/channel-content-os/README.md) — Picks up after a brief is approved. It helps turn that brief into material for different channels, then brings the layout, rendering, feedback, and final checks into the same workflow.
+- [AI Resource Library](projects/ai-resource-library/README.md) — A searchable place to keep notes on AI tools, what they do, and which entries still need checking. The catalog is meant to be useful for comparing tools, rather than just collecting links.
+- [Footballevo](projects/footballevo/README.md) — Looks at how a footballer develops over time instead of judging them by one match or one statistic. The scouting goal is to use changes in performance indicators to explore possible development curves.
+- [News Spy](projects/news-spy/README.md) (concept) — A news research idea that connects local and global events with the companies, sectors, or assets they might affect. It would help spot early signals to investigate, without treating a headline as a certain price prediction.
+- [Futboscope](projects/futboscope/README.md) — Brings football source material, production assets, and motion graphics into one working setup. The aim is to make it easier to move from an idea or match moment to a finished visual piece.
+- [Türkiye Scholarships](projects/turkiye-scholarships/README.md) — Organizes scholarship and university information for students looking at opportunities in Türkiye. The work includes a multilingual website, a booklet, and social content.
+- [History YouTube Studio](projects/history-youtube-studio/README.md) — A local prototype for making history videos with a clear path from research and scripts to narration, visuals, and editing. People still review the material before it moves forward.
+- [Kaduse Medikal](projects/kaduse-medikal/README.md) — Keeps the brand rules and visual choices for medical posts in one place, alongside tools for assembling and checking the finished content.
+- [igpipe](projects/igpipe/README.md) — An Instagram and Facebook ingestion service designed to run around the clock. It checks for new posts on a schedule, analyzes each one once, and sends the results to each project's API in order, keeping track of what the receiving system has confirmed.
 
-I’m interested in roles where thoughtful product design and dependable engineering solve practical problems.
+I’m interested in building tools that make complicated work easier to follow and easier to trust.

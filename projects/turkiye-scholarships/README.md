@@ -1,5 +1,5 @@
 # Türkiye Scholarships
 
-This project organizes scholarship and university information into a multilingual web experience for prospective students.
+Students comparing opportunities in Türkiye often have to piece together information from different places. This project organizes scholarship and university details in a multilingual website that is easier to browse.
 
-The website uses Next.js and TypeScript. Related work includes a booklet and an Instagram production workflow.
+The site uses Next.js and TypeScript. The same information work also feeds a booklet and an Instagram production workflow.

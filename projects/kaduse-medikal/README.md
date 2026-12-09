@@ -1,5 +1,5 @@
 # Kaduse Medikal
 
-Kaduse Medikal brings brand guidance, visual decisions, and post-production tools together for medical content.
+Kaduse Medikal brings the rules for the brand and the practical work of making medical posts into the same project. The goal is to keep the visual choices consistent as content moves from an idea to a finished post.
 
-The project contains a design system, a brand kit, and a technical workshop for composing and checking posts.
+It includes a design system, a brand kit, and tools for assembling and checking posts.

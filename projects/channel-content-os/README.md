@@ -1,5 +1,5 @@
 # Channel Content OS
 
-Channel Content OS supports the production side of a multi-channel content workflow. It turns approved briefs into channel-specific material and includes composition, rendering, feedback, and quality checks.
+Once an editor approves a brief, someone still has to make it work for each channel. Channel Content OS handles that part of the job: preparing channel-specific material, putting it together, rendering it, and checking the result.
 
-The system uses a Cloudflare-based service and a dashboard. Its boundaries keep source review separate from the work of designing and checking finished content.
+The Cloudflare-based service and dashboard give the production team a place to review feedback and quality checks. Source selection happens upstream, so production starts from an approved brief.

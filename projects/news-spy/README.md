@@ -2,6 +2,6 @@
 
 **Status: concept**
 
-News Spy is a proposed news intelligence platform for examining current global and local reporting through the lens of markets and asset values.
+News Spy is an idea for a news site that helps readers follow how local and global events might affect companies, sectors, and other assets.
 
-The idea is to connect news events with the companies, sectors, places, and other assets they may affect; compare emerging signals over time; and highlight cases where an asset's value could change before the wider impact becomes clear. Its outputs would be research leads and explainable indicators, not guaranteed price predictions.
+It would connect a story to the people, places, and markets involved, then watch how related stories develop. The aim is to point readers toward changes worth investigating early, with the reasoning visible alongside each signal. This is a concept, and it does not claim to predict prices with certainty.

@@ -1,5 +1,5 @@
 # Footballevo
 
-Footballevo is a scouting project focused on tracking footballers' development over time. It brings together player profiles, positions, and performance indicators to help identify patterns and explore possible growth trajectories.
+One good match tells you little about where a player might be heading. Footballevo brings player profiles, positions, and performance indicators together so scouts can look at changes over time and compare development patterns.
 
-The project uses Next.js and TypeScript, with charts that make changes in those indicators easier to inspect. Its goal is to use these patterns to estimate a player's development curve and support scouting decisions.
+The Next.js and TypeScript interface uses charts to make those changes easier to see. The longer-term goal is to use the indicators to estimate possible development curves and give scouts a clearer basis for follow-up.

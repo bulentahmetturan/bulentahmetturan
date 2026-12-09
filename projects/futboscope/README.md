@@ -1,5 +1,5 @@
 # Futboscope
 
-Futboscope is a football media workflow covering source material, production assets, and motion graphics.
+Futboscope is a working setup for making football visuals. It keeps the source material and production assets close to the graphics work, so a useful clip or match detail does not get lost between research and editing.
 
-Its project structure includes monitoring, media pipelines, and Remotion-based rendering. The workflow is under active development.
+The project includes monitoring, media pipelines, and Remotion-based rendering. It is still being developed.
