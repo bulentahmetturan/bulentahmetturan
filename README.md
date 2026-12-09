@@ -6,6 +6,8 @@ My work brings together TypeScript, JavaScript, Python, Cloudflare Workers, and 
 
 ## Selected work
 
-**[Global Content OS](https://github.com/bulentahmetturan/global-content-os)** — A source-monitoring and editorial review system with a web interface, automated ingestion, and a Cloudflare Workers/D1 backend.
+- **Global Content OS** — Source monitoring and editorial review, with a web interface, automated ingestion, and a Cloudflare Workers/D1 backend.
+- **Footballevo** — A football intelligence interface for exploring player profiles and performance over time.
+- **Türkiye Scholarships** — A multilingual website for exploring scholarship programmes and student information.
 
 I’m interested in roles where thoughtful product design and dependable engineering solve practical problems.
