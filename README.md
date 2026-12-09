@@ -11,7 +11,7 @@ These are short project overviews. The source repositories are private.
 - [Global Content OS](projects/global-content-os/README.md) — Source monitoring and editorial review.
 - [Channel Content OS](projects/channel-content-os/README.md) — Content production, rendering, and quality checks.
 - [AI Resource Library](projects/ai-resource-library/README.md) — A structured catalog of AI tools and research notes.
-- [Footballevo](projects/footballevo/README.md) — Football player profiles and performance exploration.
+- [Footballevo](projects/footballevo/README.md) — A scouting project for tracking player development and estimating future growth from performance indicators.
 - [Futboscope](projects/futboscope/README.md) — Football media and motion graphics workflow.
 - [Türkiye Scholarships](projects/turkiye-scholarships/README.md) — Scholarship information and multilingual web experience.
 - [History YouTube Studio](projects/history-youtube-studio/README.md) — Research-led video production workflow.
